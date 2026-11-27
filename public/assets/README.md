@@ -2,6 +2,13 @@
 
 > ✨ **Book trusted home services, compare recommended providers, and follow each request from booking to completion.**
 
+[![3rd Place Hackathon](https://img.shields.io/badge/🥉_Hackathon-3rd_Place-FFD700?style=for-the-badge)]()
+[![Event](https://img.shields.io/badge/🏆_Event-CSE_FEST_BAUST_2026-0A66C2?style=for-the-badge)]()
+[![React 19](https://img.shields.io/badge/⚛️_React-19-61DAFB?style=for-the-badge)]()
+[![TypeScript](https://img.shields.io/badge/📘_TypeScript-Ready-3178C6?style=for-the-badge)]()
+[![Vite 6](https://img.shields.io/badge/⚡_Vite-6-646CFF?style=for-the-badge)]()
+[![Tailwind CSS 4](https://img.shields.io/badge/🎨_Tailwind_CSS-4-06B6D4?style=for-the-badge)]()
+
 ---
 
 ## 🏆 Achievement & Recognition
